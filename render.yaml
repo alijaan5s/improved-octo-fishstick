@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: aj-ai-studio-gemini
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_IMAGE_MODEL
+        value: gemini-3.1-flash-image
+      - key: GEMINI_TEXT_MODEL
+        value: gemini-3.8-flash
+      - key: ALLOWED_ORIGINS
+        sync: false
+      - key: ADMIN_TOKEN
+        sync: false
+      - key: MAX_REQUESTS_PER_MINUTE
+        value: 20
+      - key: MAX_PROMPT_CHARS
+        value: 4000

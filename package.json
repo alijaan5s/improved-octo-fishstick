@@ -1,0 +1,20 @@
+{
+  "name": "aj-ai-studio-gemini-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Secure Gemini image-generation backend for AJ AI STUDIO Blogger frontend",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "check": "node --check src/server.js && node --check src/gemini.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@google/genai": "^1.30.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.1.0"
+  }
+}
